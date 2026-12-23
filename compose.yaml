@@ -1,0 +1,13 @@
+# Aegis Lab 02 — Local File Inclusion
+# Bound to 127.0.0.1 only. Never publish this lab on 0.0.0.0 or a public host.
+services:
+  web:
+    build: .
+    ports:
+      - "127.0.0.1:8082:8080"
+    volumes:
+      - lab-storage:/app/storage
+    restart: unless-stopped
+
+volumes:
+  lab-storage:
